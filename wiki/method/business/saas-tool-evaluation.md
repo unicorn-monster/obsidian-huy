@@ -1,6 +1,6 @@
 ---
-sources: [jforjacob-saas-moat-against-vibe-coding, jforjacob-which-saas-survives-ai-vibe-coding, jforjacob-saas-actually-worth-the-money, dtcmidas-why-track-kpis-in-google-sheets-over-saas-tools]
-updated: 2026-08-26
+sources: [jforjacob-saas-moat-against-vibe-coding, jforjacob-which-saas-survives-ai-vibe-coding, jforjacob-saas-actually-worth-the-money, dtcmidas-why-track-kpis-in-google-sheets-over-saas-tools, jforjacob-shopify-plus-fee-vs-advanced]
+updated: 2026-11-14
 ---
 
 # Đánh giá SaaS/app trả phí trong thời AI vibe-coding
@@ -54,6 +54,19 @@ DTCMidas track KPI hằng ngày bằng Google Sheets thay vì bất kỳ SaaS da
 
 > [!note] Áp cho MaxPro
 > Cân nhắc daily KPI tracker riêng bằng Google Sheets (thay vì phụ thuộc hoàn toàn Shopify analytics/Triple Whale) khi cần custom calculation nhanh (CM2, target CAC theo [[media-buying]] §Set target CAC/ROAS) — tự động hoá nhập liệu qua Upwork khi volume đủ lớn để đáng công.
+
+## Shopify Plus 0.4% fee — đắt hơn Advanced thực tế ([[jforjacob-shopify-plus-fee-vs-advanced]])
+
+jforjacob (Nov 2026): Shopify Plus tính phí **0.4% doanh thu** trên mức phí xử lý thẻ thấp hơn — sau khi tính chênh lệch processing fee, tháng vừa rồi Plus **tốn thêm $4,200 so với Advanced plan.**
+
+**Khi nào Plus đáng:** tính break-even cẩn thận, không phải chỉ nhìn processing fee. Formula đơn giản:
+- Shopify Plus = ~$2,000/tháng flat fee (cao volume) HOẶC 0.4% revenue (mức cơ bản)
+- Advanced = ~$399/tháng + processing fee cao hơn ~0.1-0.15%
+- Break-even GMV ≈ $400K–$600K/tháng tùy rate thực tế
+
+**Rule thực chiến:** dưới $400K GMV/tháng → Advanced plan thường rẻ hơn. Plus chỉ đáng khi cần feature exclusive (custom checkout, B2B, expansion store) HOẶC GMV đủ lớn để 0.1% chênh lệch processing bù được.
+
+→ MaxPro: ở giai đoạn hiện tại (mới bắt đầu scale), ở Advanced hoặc Basic là đủ. Đừng upgrade Plus vì cảm giác "professional" — tính số trước.
 
 ## Liên kết
 - Khi cân nhắc build agent/automation nội bộ thay vì mua tool: [[ai-agent-automation-stack]]
