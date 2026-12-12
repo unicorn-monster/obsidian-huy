@@ -1,6 +1,6 @@
 ---
-sources: [ecomamin-untapped-opportunity-cowork-prompts, ecomamin-ai-audit-battle-plan-workflow, ecomamin-competitor-weakness-opus-mcp, ecom-amin-opus5-icp-research-prompt]
-updated: 2026-09-21
+sources: [ecomamin-untapped-opportunity-cowork-prompts, ecomamin-ai-audit-battle-plan-workflow, ecomamin-competitor-weakness-opus-mcp, ecom-amin-opus5-icp-research-prompt, ecomamin-claude-6step-ecom-workflow]
+updated: 2026-12-12
 ---
 
 # Tìm cơ hội untapped bằng AI research (Claude Cowork/browsing)
@@ -85,3 +85,19 @@ eCom_Amin (2026-08-17): prompt Opus 5 được nối trực tiếp vào Google A
 **Tại sao mạnh hơn brainstorm thông thường:** angle không đến từ suy nghĩ — đến từ **review data thật của đối thủ**, khách hàng họ tự nói điều gì sai. Opus 5 cross-reference 100s reviews đồng thời (human researcher bỏ lỡ pattern mà model thấy ngay).
 
 **Cũ vs Mới:** 3-4h manual research/đối thủ (đọc review, forum, cross-reference) → **1 prompt, ~30 phút**. Tie §5 bước tìm cơ hội (bước 5: reverse-engineer góc thắng từ brand liền kề) — workflow này là bản **nhanh + live-data** của bước 5, áp cho competitor trực tiếp thay vì brand liền kề. Tie [[google-ads]] §Competitor defense protocol + §Transparency Center — Opus 5 MCP đọc Transparency Center tự động thay vì làm tay.
+
+## Claude 6-step: VOC → angles → keywords → creatives → pages ([[ecomamin-claude-6step-ecom-workflow]])
+eCom_Amin: quy trình dùng Claude ĐÚNG trong ecom — không phải để viết ad (phần nhỏ nhất), mà để research, angles, keywords, creatives, landing pages từ customer's own words.
+
+**6 bước:**
+1. **High-level research (Claude Project)** — tạo Claude Project cho niche, drop vào: reviews của mình, bad reviews của đối thủ, Reddit threads, support emails. Hỏi: ai mua, tại sao, họ đã thử gì trước, điều gì suýt ngăn họ. Output: buyer types + problems viết bằng ngôn ngữ người thật dùng. Mọi thứ tiếp theo build từ đây.
+2. **Competitor research (trendtrack MCP)** — kết nối trendtrack MCP để pull live ads đối thủ đang chạy, hoặc paste từ Google Ads Transparency Center + product page + offer. Hỏi: angle họ lead với là gì, offer họ push là gì, họ KHÔNG BAO GIỜ đề cập điều gì. Gap = chỗ angle của mình đến từ.
+3. **Angle map** — group mọi lý do mua thành angles: pain / use case / who it's for / benefit / comparison. Mỗi angle kèm EXACT customer phrase đứng sau nó → biết cái nào thật, cái nào Claude tự bịa. 1 angle = 1 title + 1 ad + 1 creative + 1 page.
+4. **Keyword sorting (Keyword Planner + Search Terms Report 90 ngày)** — Claude sort theo intent: problem search / category search / best+comparison / ready-to-buy / brand+competitor. Flag: search terms đã convert → target đúng; junk → negative. Tie [[google-ads]] §Keyword layers by awareness stage.
+5. **Creatives (revana MCP)** — kết nối revana MCP. Input: 1 angle + customer phrases + offer thật + swipe winning creatives đang chạy. Output: volume creative off real winners. Claude cho volume, operator quyết định cái nào live. Tie [[creative-testing]] §AI-assisted ad production.
+6. **Landing pages** — cùng angle + cùng customer phrases → page khớp traffic intent: problem search → advertorial; "best" search → comparison page. Feed vào Claude winning landing page structures từ swipe file. Rule: đừng để Claude bịa review, số liệu, claim — nếu không có trong input thì không lên page. Tie [[funnel-and-landing]], [[presell-pages]].
+
+**Core thesis:** feed customer's OWN words first → Claude research/angle/keyword/creative/page từ đó. Hầu hết store dùng Claude viết ad = phần nhỏ nhất. Quy trình này dùng toàn bộ pipeline từ VOC đến landing page.
+
+> [!note] MaxPro
+> Claude Project MaxPro: load reviews + bad reviews đối thủ Amazon + Reddit dog grooming → bước 1 ra buyer types thật. Keyword planner export + 90-ngày search terms → bước 4 sort intent → tích hợp vào [[google-ads]] §Keyword layers. trendtrack MCP → bước 2 pull active ads đối thủ cùng category.
