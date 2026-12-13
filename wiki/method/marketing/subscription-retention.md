@@ -1,6 +1,6 @@
 ---
-sources: [maxwellcopy-subscription-brand-teardown, maxwellcopy-subscription-4-metrics-track, maxwellcopy-subscription-onboarding-churn, maxwellcopy-subscriber-onboarding-21days, maxwellcopy-day30-rebill-klaviyo-reframe, maxwellcopy-billing-email-ab-test-cancel, maxwellcopy-retention-10-drivers-ltv, scalabilityschool-50-angle-strategy, maxwellcopy-founder-video-cancel-flow, maxwellcopy-ai-shifts-retention-value, maxwellcopy-creatine-survey-ltv-unlock, maxwellcopy-subscription-11-rules, maxwellcopy-billing-reminder-ab-test, maxwellcopy-subscription-streak-tracker, maxwellcopy-agency-stats-june-2026, maxwellcopy-welltv-ltv-retention-analytics, maxwellcopy-zaymo-in-email-subscription-churn, maxwellcopy-billing-reminder-good-bad, maxwellcopy-churn-free-gift-reveal, maxwellcopy-subscription-billing-founders, ecomchasedimond-subscription-billing-fix, maxwellcopy-cancel-flow-survey, eCom_Amin-lumin-free-trial-strategy, ecom-amin-lumin-free-trial-offer, jforjacob-how-we-cut-churn-25-percent, jforjacob-free-gifts-tank-subscription-conversion, jforjacob-retard-proof-subscription-brand-formula, jforjacob-upsell-supply-not-subscription, jforjacob-test-post-purchase-upsells, maxwellcopy-cancel-splash-page, maxwellcopy-subscription-refund-upsell, maxwellcopy-subscription-playbook-ecom, maxwellcopy-subscription-conversion-tactics-2026, maxwellcopy-subscription-master-guide-signal, maxwellcopy-subscription-first-order-take-rate, maxwellcopy-email-onboarding-5-jobs, maxwellcopy-rebill-cancel-rate-38pct, maxwellcopy-billing-reminder-churn-proof, maxwellcopy-subscription-non-negotiables, maxwellcopy-rebill-free-gift-data, maxwellcopy-subscription-three-options, dtcmidas-subscription-takerate-ltv, jforjacob-subscription-platform-fee]
-updated: 2026-11-13
+sources: [maxwellcopy-subscription-brand-teardown, maxwellcopy-subscription-4-metrics-track, maxwellcopy-subscription-onboarding-churn, maxwellcopy-subscriber-onboarding-21days, maxwellcopy-day30-rebill-klaviyo-reframe, maxwellcopy-billing-email-ab-test-cancel, maxwellcopy-retention-10-drivers-ltv, scalabilityschool-50-angle-strategy, maxwellcopy-founder-video-cancel-flow, maxwellcopy-ai-shifts-retention-value, maxwellcopy-creatine-survey-ltv-unlock, maxwellcopy-subscription-11-rules, maxwellcopy-billing-reminder-ab-test, maxwellcopy-subscription-streak-tracker, maxwellcopy-agency-stats-june-2026, maxwellcopy-welltv-ltv-retention-analytics, maxwellcopy-zaymo-in-email-subscription-churn, maxwellcopy-billing-reminder-good-bad, maxwellcopy-churn-free-gift-reveal, maxwellcopy-subscription-billing-founders, ecomchasedimond-subscription-billing-fix, maxwellcopy-cancel-flow-survey, eCom_Amin-lumin-free-trial-strategy, ecom-amin-lumin-free-trial-offer, jforjacob-how-we-cut-churn-25-percent, jforjacob-free-gifts-tank-subscription-conversion, jforjacob-retard-proof-subscription-brand-formula, jforjacob-upsell-supply-not-subscription, jforjacob-test-post-purchase-upsells, maxwellcopy-cancel-splash-page, maxwellcopy-subscription-refund-upsell, maxwellcopy-subscription-playbook-ecom, maxwellcopy-subscription-conversion-tactics-2026, maxwellcopy-subscription-master-guide-signal, maxwellcopy-subscription-first-order-take-rate, maxwellcopy-email-onboarding-5-jobs, maxwellcopy-rebill-cancel-rate-38pct, maxwellcopy-billing-reminder-churn-proof, maxwellcopy-subscription-non-negotiables, maxwellcopy-rebill-free-gift-data, maxwellcopy-subscription-three-options, dtcmidas-subscription-takerate-ltv, jforjacob-subscription-platform-fee, maxwellcopy-retention-7-tactics]
+updated: 2026-12-13
 ---
 
 # Subscription retention — onboarding / churn / rebill (FOR SUBS)
@@ -532,3 +532,21 @@ Tie [[dtcmidas-subscription-takerate-ltv]] ↔ §4 metric SUB-1 ↔ §Operationa
 **Hành động:** Khi lựa chọn sub platform, check transaction fee structure — recurring-only fee = economics tốt hơn. Negotiation point với platform hiện tại.
 
 → MaxPro: khi chọn platform cho sub consumables (replacement grinding bits, balm), so sánh fee structure — first-order fee vs recurring-only. Document trong financial model để tính đúng contribution margin per subscriber.
+
+## Retention maxxing — 7 tactics cross-map với 10 driver LTV ([[maxwellcopy-retention-7-tactics]])
+maxwellcopy (2026-12-13): *"Retention maxxing is the GREATEST growth strategy for ecom brands going into 2027."* 7 tactics, cross-map sang 10-driver table ở §10 driver LTV ở trên:
+
+| Tactic | Mapping |
+|---|---|
+| 1. **Subscription program** — renewal tự động, không để khách phải nhớ reorder (đặc biệt CPG + clothing) | Mô hình sub nền tảng của toàn trang này |
+| 2. **Drop products/flavors mỗi quý** — incentive lớn nhất để khách quay lại | Driver #1 (new product drops) |
+| 3. **Premium unboxing** (Apple-level: thùng mở là trải nghiệm) | Driver #9 (unboxing) |
+| 4. **Email 2-3x/tuần minimum** — mỗi email phải đáng mở | Driver #10 (clean, active email list) → tie [[email-marketing]] |
+| 5. **Test timing + offers trên data của mình** — rebuy cycle thật, không "10% off mặc định" | Driver #7 (replenishment timing per data) + Driver #2 (offers sáng tạo) |
+| 6. **Community / Facebook group** — khách cảm thấy thuộc về một cái gì đó lớn hơn | **NET-NEW** — chưa có trong 10-driver table |
+| 7. **Incredible onboarding** — đây là nơi churn được quyết định | Driver #3 (onboarding + education đúng cách) |
+
+**Driver #11 net-new: Community** — tạo chỗ cho khách kết nối với nhau (private group, Discord, forum). Cơ chế: *"people love feeling like they're part of something"* — khách tương tác với nhau thay vì chỉ với brand → identity anchor mạnh hơn driver #4 (AG1-style branding) vì nó 2 chiều, không chỉ 1 chiều brand→customer.
+
+> [!note] MaxPro hiện tại (non-sub)
+> Dùng được ngay: driver #3 (onboarding "cách dùng để không đau con") + driver #9 (unboxing) + community (Facebook group chủ chó) + driver #2 (email tần suất tối thiểu). Tie §10 driver LTV (note cuối: driver 3/4/9 quick-win kể cả khi chưa có sub).
