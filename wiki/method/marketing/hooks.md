@@ -1,6 +1,6 @@
 ---
-sources: [native-statics-machine-guide, maxpro-hooks-shortlist, kittysupps-swipe-lines, dtcquizbuilder-native-ads-workflow, kittysupps-adlib-census-2026-06, ecomtable-dental-hooks-swipe, ecomamin-google-ads-budget-pov-hook, dtcmidas-storytelling-ads-scale-unlock, jforjacob-hook-promise-of-payoff-retention, jforjacob-text-overlay-hooks-promise-of-payoff, jforjacob-question-hooks-vs-open-loops, jforjacob-ai-ugc-product-reveal, jforjacob-full-ad-script-formula-hook-to-cta, jforjacob-video-ad-script-skeleton, jforjacob-delayed-payoff-authority-stack-ad-framework, jforjacob-formula-for-truly-unaware-ads, schwartz-rodale-method-lecture, 0xroas-drama-ads-ragebait-structure, jforjacob-story-watch-time, ecomchasedimond-grok-bot-boost, 0xroas-drama-ads-ragebait-tactics, dtcquizbuilder-hears-improov-doubt-hook, 0xroas-seedance-drama-ads-2026, dtcquizbuilder-hospital-knee-no-product-hook, dtcquizbuilder-quiet-protector-advertorial, jforjacob-format-longevity-doomscroll, 0xroas-1v10-ai-ads-format, ecomchasedimond-ai-copy-adjective-to-fact, dtcmidas-ad-script-18step-ai-animated]
-updated: 2026-11-09
+sources: [native-statics-machine-guide, maxpro-hooks-shortlist, kittysupps-swipe-lines, dtcquizbuilder-native-ads-workflow, kittysupps-adlib-census-2026-06, ecomtable-dental-hooks-swipe, ecomamin-google-ads-budget-pov-hook, dtcmidas-storytelling-ads-scale-unlock, jforjacob-hook-promise-of-payoff-retention, jforjacob-text-overlay-hooks-promise-of-payoff, jforjacob-question-hooks-vs-open-loops, jforjacob-ai-ugc-product-reveal, jforjacob-full-ad-script-formula-hook-to-cta, jforjacob-video-ad-script-skeleton, jforjacob-delayed-payoff-authority-stack-ad-framework, jforjacob-formula-for-truly-unaware-ads, schwartz-rodale-method-lecture, 0xroas-drama-ads-ragebait-structure, jforjacob-story-watch-time, ecomchasedimond-grok-bot-boost, 0xroas-drama-ads-ragebait-tactics, dtcquizbuilder-hears-improov-doubt-hook, 0xroas-seedance-drama-ads-2026, dtcquizbuilder-hospital-knee-no-product-hook, dtcquizbuilder-quiet-protector-advertorial, jforjacob-format-longevity-doomscroll, 0xroas-1v10-ai-ads-format, ecomchasedimond-ai-copy-adjective-to-fact, dtcmidas-ad-script-18step-ai-animated, ecomamin-buzzsearch-voc-research]
+updated: 2026-12-15
 ---
 
 # Hooks
@@ -343,3 +343,16 @@ AI viết draft được — nhưng adjective là tell lộ AI trước khi gử
 Nếu không tìm được fact = cắt từ đó.
 
 **Tại sao quan trọng với hook:** hook AI thường ra: "ultra-soft, premium, fast-acting" — không có anchoring cụ thể nào, reader không "thấy" được. Fact = specificity = credibility. Tie §Authority demonstration (hook #7) — authority cần specific fact, không adjective. → MaxPro: "gentle on sensitive paws" → "whisper-quiet 45dB motor" / "won't overheat in 10-minute session."
+
+## VOC research — hook vocabulary từ comment thật ([[ecomamin-buzzsearch-voc-research]])
+eCom_Amin: Buzzsearch = công cụ VOC research underrated nhất cho ecom — kéo comment thật từ **Reddit, TikTok, YouTube, Facebook** (không phải AI bịa), gắn link nguồn từng quote, tự tag pain points / objections / failed solutions / desired outcomes. Giải quyết vấn đề cốt lõi của hook research: hook viết từ ngôn ngữ KHÁCH dùng thật resonates hơn ngôn ngữ brand đoán.
+
+**6 use case:**
+1. Paste link TikTok / YouTube → kéo toàn bộ comment section → đọc người xem nói gì dưới ad đối thủ (competitor intelligence)
+2. Tag tự động: pain points · objections · "điều đã thử fail" · "điều thực sự muốn" → không phải đọc 1,000 comment tay
+3. Mỗi quote gắn link nguồn gốc → verify được, không phải AI hallucinate
+4. Output → hooks viết bằng exact words của buyer (§AI copy: adjective → fact — fact đó lấy từ VOC thật, không đoán)
+5. Paste URL competitor ad → kéo comment objections → biết preemptive objection removal nào cần trong hook (tie §Buyer's Private Doubt, [[dtcquizbuilder-hears-improov-doubt-hook]])
+6. **MCP + Claude integration** → hỏi thẳng trong chat *"what do people hate about posture correctors, give me 5 hooks"* → Claude kéo comment + viết hook ngay không rời tab
+
+→ MaxPro: paste link ad đối thủ (Dremel / Casfuy nail grinder) vào Buzzsearch → kéo comment → tag objections → biết buyer doubt thật là gì (không phải đoán) → viết hook từ exact phrasing đó. Tie [[email-marketing]] §post-purchase survey — 2 nguồn VOC bổ trợ nhau (competitor's customers pre-buy vs your customers post-buy).
