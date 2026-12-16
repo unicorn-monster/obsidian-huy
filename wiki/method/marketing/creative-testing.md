@@ -1,6 +1,6 @@
 ---
-sources: [native-statics-machine-guide, low-budget-creative-testing-playbook, maxwellcopy-ab-testing-scale, dtcmidas-net-new-vs-iteration-ratio, rubiinov-gruns-100m-funnel-teardown, 0xroas-ai-ads-agent, maxwellcopy-1b-dtc-funnel-6-stages, 0xroas-ai-ugc-under-dollar-infinite-video, dtcmidas-500k-month-4months, ecomamin-48-laws-google-advertising, jforjacob-what-a-winning-ad-looks-like, jforjacob-soft-metrics-hide-winning-ads, jforjacob-cpa-doesnt-tell-full-story, jforjacob-soft-metrics-before-after-reveal-hook, jforjacob-soft-metrics-tell-the-story-behind-cpa, jforjacob-testing-is-for-learnings-not-low-cpa, jforjacob-track-every-element-instead-of-spam-testing, jforjacob-single-variant-changes-in-testing-ad-sets, jforjacob-keep-single-variable-tests-despite-andromeda, jforjacob-cheap-cpc-no-conversions-build-the-lander, jforjacob-dedicated-lander-for-good-soft-metrics, dtcmidas-test-concepts-not-creatives, dtcmidas-test-every-ad-seven-days-with-intent, dtcmidas-is-the-image-or-the-copy-driving-your-winning-static, dtcmidas-why-should-you-analyze-your-losing-ads, dtcmidas-weekly-creative-testing-feedback-loop, dtcmidas-should-you-speed-up-your-video-ads, dtcmidas-how-do-you-iterate-a-winning-ad, dtcmidas-how-to-milk-a-winning-ad-for-months, dtcmidas-iterate-your-top-spender-never-kill-it, dtcmidas-fighting-creative-fatigue, dtcmidas-doomscroll-new-ad-formats, dtcmidas-discount-margin-test, ecomamin-gpt63-astra-hook-testing]
-updated: 2026-12-12
+sources: [dtcquizbuilder-vwo-ab-test-hack, native-statics-machine-guide, low-budget-creative-testing-playbook, maxwellcopy-ab-testing-scale, dtcmidas-net-new-vs-iteration-ratio, rubiinov-gruns-100m-funnel-teardown, 0xroas-ai-ads-agent, maxwellcopy-1b-dtc-funnel-6-stages, 0xroas-ai-ugc-under-dollar-infinite-video, dtcmidas-500k-month-4months, ecomamin-48-laws-google-advertising, jforjacob-what-a-winning-ad-looks-like, jforjacob-soft-metrics-hide-winning-ads, jforjacob-cpa-doesnt-tell-full-story, jforjacob-soft-metrics-before-after-reveal-hook, jforjacob-soft-metrics-tell-the-story-behind-cpa, jforjacob-testing-is-for-learnings-not-low-cpa, jforjacob-track-every-element-instead-of-spam-testing, jforjacob-single-variant-changes-in-testing-ad-sets, jforjacob-keep-single-variable-tests-despite-andromeda, jforjacob-cheap-cpc-no-conversions-build-the-lander, jforjacob-dedicated-lander-for-good-soft-metrics, dtcmidas-test-concepts-not-creatives, dtcmidas-test-every-ad-seven-days-with-intent, dtcmidas-is-the-image-or-the-copy-driving-your-winning-static, dtcmidas-why-should-you-analyze-your-losing-ads, dtcmidas-weekly-creative-testing-feedback-loop, dtcmidas-should-you-speed-up-your-video-ads, dtcmidas-how-do-you-iterate-a-winning-ad, dtcmidas-how-to-milk-a-winning-ad-for-months, dtcmidas-iterate-your-top-spender-never-kill-it, dtcmidas-fighting-creative-fatigue, dtcmidas-doomscroll-new-ad-formats, dtcmidas-discount-margin-test, ecomamin-gpt63-astra-hook-testing]
+updated: 2026-12-16
 ---
 
 # Creative testing — isolate-one-layer (low-budget)
@@ -245,3 +245,31 @@ eCom_Amin (2026-12-12): GPT 6.3 Astra viết từng frame bằng code (không d�
 **Hàm ý:** brands làm được điều này trong Q1 → testing velocity → data nhiều hơn → winner nhanh hơn → scale sớm hơn. Corroborate §nhịp 10-test/tuần: bottleneck là sản xuất hooks đủ nhanh, không phải ý tưởng thiếu.
 
 > Theo dõi GPT 6.3 Astra khi MaxPro scale thêm budget — đặc biệt cho static "ugly" frame test trước khi commit video production.
+
+## Spy competitor A/B tests bằng VWO console hack ([[dtcquizbuilder-vwo-ab-test-hack]])
+@DTC_Quizbuilder: mọi brand chạy VWO (công cụ A/B testing phổ biến) đang **leak tên toàn bộ test đang chạy** vào browser console — công khai, không cần login.
+
+**Cách làm (30 giây, bất kỳ brand nào):**
+1. Mở website brand cần spy
+2. Right click → Inspect → Console tab
+3. Paste: `Object.values(_vwo_exp).map(e=>e.name)`
+4. Hit ENTER
+
+**Output:** danh sách tên mọi A/B test đang chạy live — theo đúng tên mà team brand đặt cho test.
+
+**Ví dụ thực tế — AG1 (supplement brand lớn):** 9 tests cùng lúc, bao gồm:
+- *"Start the Quiz Where Indecision Happens | Homepage"* → đang test quiz placement trên homepage
+- *"90 Day $ Savings in Cart"* → đang test messaging tiết kiệm 90 ngày trong cart
+- *"Mini-Tote Builder vs Offer PDP Route"* → đang test bundle builder vs offer page
+- *"HSA/FSA + Truemed Above Cart Checkout"* → đang test health savings messaging trên checkout
+
+**Insight từ tên test:** tên test không chỉ leak "cái gì" mà còn leak **hypothesis** của team (vd "Start the Quiz Where Indecision Happens" = họ biết indecision xảy ra tại homepage và đang test quiz làm giải pháp).
+
+**Giới hạn:** chỉ work với brand dùng VWO (phổ biến ở mid-large DTC). Không work với Optimizely, Adobe Target, Convert hay custom A/B setup.
+
+**Áp dụng:**
+- Research trước khi test: xem đối thủ trong niche đang test gì → ưu tiên test cùng hypothesis thắng của họ
+- Học từ tên test: nếu AG1 đang test "quiz where indecision happens on homepage" → hypothesis đó là viable cho bất kỳ supplement/pet product nào có phức tạp tương đương
+- Format tên test của mình tương tự → dễ share hypothesis trong team
+
+→ MaxPro: check Chewy, BarkBox, hoặc supplement brand lớn trong pet space xem họ đang test gì. Nếu thấy pattern quiz/checkout/bundle test → đó là signal thesis đó viable, không phải riêng của mình. Tie [[quiz-funnels]] §quiz placement + §2-gate kill (test hypothesis từ competitor trước khi tốn $5/static).

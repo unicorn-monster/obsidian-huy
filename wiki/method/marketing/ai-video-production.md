@@ -1,6 +1,6 @@
 ---
-sources: [galba-ai-video-model-pricing-matrix, 0xroas-ai-song-ads-workflow, 0xroas-veo-ai-cost-breakdown, 0xroas-ai-ad-formats-tof-bof, ecomamin-seedance-google-ads-creative, 0xroas-seedance-ugc-workflow, 0xroas-seedance25-ad-formats, 0xroas-ai-native-statics-blog-video, ecomamin-seedance-opus5-yt-workflow, 0xROAS-canvas-ugc-ai-workflow, 0xroas-ai-video-formats-under-2-dollars, 0xroas-seedance-25-capabilities, 0xroas-ai-singing-ads-automation, ecomchasedimond-ai-video-pattern-blindness, ecomamin-ai-prompts-google-ads-creative, jforjacob-ai-podcast-ad-clipping-strategy, jforjacob-fix-ai-image-gen-label-spelling, jforjacob-chatgpt-style-prompt-from-reference-photo, jforjacob-chatgpt-product-photography-prompt, jforjacob-ai-video-ads-just-use-google-flow, jforjacob-veo-3-consistent-characters-frame-to-video, jforjacob-ai-ugc-is-not-faster-than-real-ugc, jforjacob-ai-ugc-arcads-bubble, jforjacob-does-icon-live-up-to-hype, dtcmidas-are-ai-animation-ads-worth-testing, dtcmidas-does-obvious-ai-slop-outperform-polished-ads, dtcmidas-veo3-ads-that-print, dtcmidas-ai-video-ad-tool-stack, dtcmidas-ai-model-stack-for-ad-work, 0xroas-ai-video-script-story-2026, 0xroas-gpt6-seedance-automation-2026, 0xroas-lego-drama-ad-style-2026, 0xroas-ai-ugc-yapping-dollar-2026, dtcmidas-muse-europe-access, 0xroas-ai-drama-ads-automated-pipeline, 0xroas-v6-seedance-ai-ad-formats, 0xroas-baby-drama-ads-format, 0xroas-pixar-ugc-ad-format, 0xroas-agentic-ai-video-editor, 0xroas-seedance-25-motion-transfer, 0xroas-ai-editing-compounding-skill-loop, 0xroas-ai-ad-formats-dirt-cheap, 0xroas-wan30-vs-seedance-ai-ugc, 0xroas-drama-ads-emotion-appeal, 0xroas-ragebait-drama-framework, 0xroas-ai-video-reference-quality]
-updated: 2026-11-13
+sources: [0xroas-seedance-26-features, galba-ai-video-model-pricing-matrix, 0xroas-ai-song-ads-workflow, 0xroas-veo-ai-cost-breakdown, 0xroas-ai-ad-formats-tof-bof, ecomamin-seedance-google-ads-creative, 0xroas-seedance-ugc-workflow, 0xroas-seedance25-ad-formats, 0xroas-ai-native-statics-blog-video, ecomamin-seedance-opus5-yt-workflow, 0xROAS-canvas-ugc-ai-workflow, 0xroas-ai-video-formats-under-2-dollars, 0xroas-seedance-25-capabilities, 0xroas-ai-singing-ads-automation, ecomchasedimond-ai-video-pattern-blindness, ecomamin-ai-prompts-google-ads-creative, jforjacob-ai-podcast-ad-clipping-strategy, jforjacob-fix-ai-image-gen-label-spelling, jforjacob-chatgpt-style-prompt-from-reference-photo, jforjacob-chatgpt-product-photography-prompt, jforjacob-ai-video-ads-just-use-google-flow, jforjacob-veo-3-consistent-characters-frame-to-video, jforjacob-ai-ugc-is-not-faster-than-real-ugc, jforjacob-ai-ugc-arcads-bubble, jforjacob-does-icon-live-up-to-hype, dtcmidas-are-ai-animation-ads-worth-testing, dtcmidas-does-obvious-ai-slop-outperform-polished-ads, dtcmidas-veo3-ads-that-print, dtcmidas-ai-video-ad-tool-stack, dtcmidas-ai-model-stack-for-ad-work, 0xroas-ai-video-script-story-2026, 0xroas-gpt6-seedance-automation-2026, 0xroas-lego-drama-ad-style-2026, 0xroas-ai-ugc-yapping-dollar-2026, dtcmidas-muse-europe-access, 0xroas-ai-drama-ads-automated-pipeline, 0xroas-v6-seedance-ai-ad-formats, 0xroas-baby-drama-ads-format, 0xroas-pixar-ugc-ad-format, 0xroas-agentic-ai-video-editor, 0xroas-seedance-25-motion-transfer, 0xroas-ai-editing-compounding-skill-loop, 0xroas-ai-ad-formats-dirt-cheap, 0xroas-wan30-vs-seedance-ai-ugc, 0xroas-drama-ads-emotion-appeal, 0xroas-ragebait-drama-framework, 0xroas-ai-video-reference-quality]
+updated: 2026-12-16
 ---
 
 # AI video production — chọn model theo giá & theo shot
@@ -488,3 +488,17 @@ Workflow:
 **Practical:** Trước khi gen: compress reference về 480p/720p optimal — sweet spot quality range, không phải thấp nhất có thể.
 
 → MaxPro: khi dùng Seedance hoặc Veo để gen product demo / UGC-style: prep reference video library ở 720p. Nhân vật reference (người dùng grinder, chó react) đều cần ở 720p minimum. Tie §Seedance 2.5 (Seedance lấy input → cheaper cost + better quality với reference tốt) + §Agentic pipeline — reference quality là đầu vào của cả pipeline.
+
+## Seedance 2.6 — capability update ([[0xroas-seedance-26-features]])
+@0xROAS (2026-12-16): Seedance 2.6 ra mắt với 4 cải tiến kỹ thuật so với 2.5:
+
+1. **Better adherence** — video output bám sát prompt/reference hơn, giảm hallucination cảnh
+2. **Better voice adherence** — lipsync + voice timing cải thiện (đặc biệt quan trọng cho talking-head/yapper format)
+3. **Longer video clips** — tăng max clip length (chi tiết spec chưa công bố, nhưng là net-new so với 2.5)
+4. **Better camera control** — điều hướng góc máy, pan/tilt chính xác hơn
+
+@0xROAS comment: *"We are about to cook more crazy drama ads."*
+
+**Hàm ý:** Seedance 2.6 nâng cả 4 trục quan trọng nhất (adherence, voice, length, camera) cùng lúc — nếu đang dùng 2.5, upgrade pipeline lên 2.6. Đặc biệt relevant cho drama ads (cần camera control + adherence) và yapper/talking-head (cần voice adherence). Better adherence + longer clips = ít lần gen lại + ít ghép clip = CPM thực tế giảm. Tie §Seedance 2.5 — capability update (2026-08-23) ở trên: pattern Seedance iterate cải thiện đều mỗi major version, không phải chỉ marketing.
+
+→ MaxPro: nếu đang dùng Seedance 2.5 cho drama ads hoặc yapper format, test 1 batch bằng 2.6 để confirm adherence + voice improvement thực tế. Tie §V6 + Seedance 2.5 format list + §Drama ads automated pipeline.

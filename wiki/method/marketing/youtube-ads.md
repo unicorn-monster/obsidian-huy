@@ -1,6 +1,6 @@
 ---
-sources: [ecomamin-youtube-ads-scaling-system, ecomamin-youtube-shorts-repurposing-blueprint, ecom-amin-youtube-ads-10x-search, ecomamin-youtube-ads-13m-goldmine]
-updated: 2026-10-31
+sources: [ecomamin-grokbot-claude-youtube-workflow, ecomamin-youtube-ads-scaling-system, ecomamin-youtube-shorts-repurposing-blueprint, ecom-amin-youtube-ads-10x-search, ecomamin-youtube-ads-13m-goldmine]
+updated: 2026-12-16
 ---
 
 # YouTube Ads — hệ thống end-to-end cho ecom
@@ -123,3 +123,54 @@ Nguồn: [[ecomamin-youtube-ads-13m-goldmine]]. Brand scale $0→$13M mostly on 
 **Không cần Google Ads history:** từ ngày 1 có thể chạy YouTube — barrier to entry thấp hơn nhiều người nghĩ.
 
 → MaxPro: bắt đầu tuần 1 với 2–3 existing UGC clips (calm-dog demos, founder PoV) — không cần quay mới. Budget $50/day, track branded search volume hằng tuần. Tie §Ecosystem 6 mảnh + §Phase 1 4-week test + §Branded search signal.
+
+## Grokbot + Claude — 6-step YouTube ad workflow ([[ecomamin-grokbot-claude-youtube-workflow]])
+@eCom_Amin: workflow đầy đủ dùng Grokbot (Grok) + Claude để sản xuất YouTube story ads. Scale được multi 5-fig/day per brand trên YouTube.
+
+**Step 1 — Grokbot research (2 loại):**
+- **Trendtrack:** scrape 10-20 competitor video ads đang chạy lâu nhất (longest-running = proven)
+- **Buzzsearch:** scrape YouTube/Facebook/Reddit comments → collect phrases khách dùng để mô tả vấn đề của họ (exact customer language, không phải paraphrase)
+
+**Step 2 — Study winning ads:**
+Break down 2-3 winner section by section theo 3 trục:
+- On-screen: cái gì đang hiện
+- Being said: cái gì đang nói
+- Belief shift: cái gì thay đổi trong đầu viewer
+→ Tìm ra gap: cái audience cần nghe mà chưa ai nói
+
+**Step 3 — Grokbot controls Claude (viết story concepts):**
+Grokbot (không phải người dùng) viết prompt cho Claude → 5 story concepts. Mỗi concept = **1 scripted story hoàn chỉnh**, không chỉ 1 angle:
+- Characters cụ thể
+- Situation cụ thể
+- Twist cụ thể
+- **Product là PHẦN CỦA CỐT TRUYỆN, không phải pitch tách riêng**
+
+**Step 4 — Grokbot holds Claude to standards (6-point QC):**
+Grokbot kiểm tra output của Claude theo 6 tiêu chí:
+1. Scripted story (không phải list claim)
+2. Opens with hook ≤3 giây
+3. 4 different hooks trên cùng 1 body (hook isolation cho A/B)
+4. Product nằm trong story, không phải pitch ngoài
+5. Real customer words (từ buzzsearch, không phải paraphrase)
+6. No made-up claims
+
+**Step 5 — Production:**
+Revana hoặc Higgsfield để produce video từ script
+
+**Step 6 — Test setup:**
+- **Platform:** Demand Gen YouTube only
+- **Placements:** in-stream + in-feed + shorts BẬT; discover/gmail/display TẮT
+- **Structure:** 1 concept / 1 campaign
+- **Budget:** $100/day minimum, max conversions
+- **Targeting:** không target (rộng, để algo học)
+- **Format:** vertical 9:16
+- **Đánh giá:** chờ 48h trước khi judge
+- **Fatigue:** winner tire sau ~3 tuần → giữ weekly concept mới trong pipeline liên tục
+- **Scale ceiling:** multi 5-fig/day per brand khi đã có winner
+
+**Hàm ý:**
+- Story concept (không phải angle) là đơn vị test — 1 concept = 1 scripted story, 4 hook variations
+- Grokbot-controls-Claude pattern: dùng LLM thứ nhất để brief LLM thứ hai → tránh người dùng bị lost-in-the-weeds khi viết prompt
+- Buzzsearch → customer words → real phrases trong script = tránh "made-up claims" một cách có hệ thống
+
+→ MaxPro: buzzsearch trên Reddit r/dogs, YouTube comments "dog nail grinding" → collect phrases → đưa vào Claude qua Grokbot workflow. 4 hook variations trên story "chủ chó lo lắng → MaxPro → chó bình tĩnh" → test Demand Gen 48h. Tie §Phase 1 4-week test + [[ai-video-production]] §Seedance 2.5 Opus 5 YT workflow (cùng platform, khác production path) + [[creative-testing]] §Test theo round (4 hook = R3 isolation).
